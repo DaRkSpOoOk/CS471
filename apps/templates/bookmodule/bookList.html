@@ -1,0 +1,15 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Book List{% endblock title %}
+
+{% block content %}
+<h1>Books</h1>
+
+{% for book in books %}
+<h3>{{ book.title }}</h3>
+<p>{{ book.author }}</p>
+<hr>
+{% empty %}
+<p>No books found.</p>
+{% endfor %}
+{% endblock content %}
