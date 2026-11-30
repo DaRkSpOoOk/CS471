@@ -1,0 +1,26 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Lab 9 Task 3{% endblock title %}
+
+{% block content %}
+<h1>Oldest Book per Publisher</h1>
+
+<table class="stats">
+  <tr>
+    <th>Publisher</th>
+    <th>Oldest book</th>
+    <th>Published</th>
+  </tr>
+  {% for entry in publisher_books %}
+  <tr>
+    <td>{{ entry.publisher.name }}</td>
+    {% if entry.oldest_book %}
+    <td>{{ entry.oldest_book.title }}</td>
+    <td>{{ entry.oldest_book.pubdate|date:"Y-m-d" }}</td>
+    {% else %}
+    <td colspan="2">No books found.</td>
+    {% endif %}
+  </tr>
+  {% endfor %}
+</table>
+{% endblock content %}

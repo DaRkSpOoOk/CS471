@@ -1,0 +1,26 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Lab 9 Task 2{% endblock title %}
+
+{% block content %}
+<h1>Publisher Book Stock</h1>
+
+<table class="stats">
+  <tr>
+    <th>Publisher</th>
+    <th>Location</th>
+    <th>Total stock</th>
+  </tr>
+  {% for publisher in publishers %}
+  <tr>
+    <td>{{ publisher.name }}</td>
+    <td>{{ publisher.location }}</td>
+    <td>{{ publisher.total_stock }}</td>
+  </tr>
+  {% empty %}
+  <tr>
+    <td colspan="3">No publishers found.</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock content %}

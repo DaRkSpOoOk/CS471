@@ -1,0 +1,22 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Lab 9 Task 5{% endblock title %}
+
+{% block content %}
+<h1>Highly Rated Books per Publisher</h1>
+
+<table class="stats">
+  <tr>
+    <th>Publisher</th>
+    <th>Highly rated books</th>
+    <th>Quantity</th>
+  </tr>
+  {% for publisher in publishers %}
+  <tr>
+    <td>{{ publisher.name }}</td>
+    <td>{{ publisher.highly_rated }}</td>
+    <td>{{ publisher.total_quantity|default:"0" }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock content %}

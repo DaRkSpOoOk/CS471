@@ -1,0 +1,23 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Lab 9 Task 1{% endblock title %}
+
+{% block content %}
+<h1>Book Availability</h1>
+<p>Total stock: {{ total_quantity }}</p>
+
+<table class="stats">
+  <tr>
+    <th>Title</th>
+    <th>Quantity</th>
+    <th>Availability</th>
+  </tr>
+  {% for book in books %}
+  <tr>
+    <td>{{ book.title }}</td>
+    <td>{{ book.quantity }}</td>
+    <td>{{ book.availability|floatformat:2 }}%</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock content %}
