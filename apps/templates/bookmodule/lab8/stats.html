@@ -1,0 +1,30 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Book Statistics{% endblock title %}
+
+{% block content %}
+<h1>Book Statistics</h1>
+
+<table class="stats">
+  <tr>
+    <th>Number of books</th>
+    <td>{{ stats.book_count }}</td>
+  </tr>
+  <tr>
+    <th>Total price</th>
+    <td>{{ stats.total_price }}</td>
+  </tr>
+  <tr>
+    <th>Average price</th>
+    <td>{{ stats.average_price }}</td>
+  </tr>
+  <tr>
+    <th>Maximum price</th>
+    <td>{{ stats.max_price }}</td>
+  </tr>
+  <tr>
+    <th>Minimum price</th>
+    <td>{{ stats.min_price }}</td>
+  </tr>
+</table>
+{% endblock content %}

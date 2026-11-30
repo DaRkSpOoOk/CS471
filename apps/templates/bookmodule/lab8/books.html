@@ -1,0 +1,16 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Lab 8{% endblock title %}
+
+{% block content %}
+<h1>{{ heading }}</h1>
+
+{% for book in books %}
+<h3>ID: {{ book.id }}, Title: {{ book.title }}</h3>
+<p>Author: {{ book.author }}</p>
+<p>Price: {{ book.price }} | Edition: {{ book.edition }}</p>
+<hr>
+{% empty %}
+<p>No books found.</p>
+{% endfor %}
+{% endblock content %}
