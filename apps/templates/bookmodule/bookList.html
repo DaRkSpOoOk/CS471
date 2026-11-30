@@ -6,8 +6,10 @@
 <h1>Books</h1>
 
 {% for book in books %}
-<h3>{{ book.title }}</h3>
+<h3>ID: {{ book.id }}, Title: {{ book.title }}</h3>
 <p>{{ book.author }}</p>
+{% if book.price %}<p>Price: {{ book.price }}</p>{% endif %}
+{% if book.edition %}<p>Edition: {{ book.edition }}</p>{% endif %}
 <hr>
 {% empty %}
 <p>No books found.</p>
