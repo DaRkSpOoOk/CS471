@@ -1,0 +1,148 @@
+body {
+    margin: 20px;
+    font-family: Arial, sans-serif;
+    color: #222222;
+}
+
+a {
+    color: #006699;
+}
+
+.links a {
+    display: block;
+    padding: 15px;
+    text-align: center;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+#link1 {
+    background-color: #b7f0b1;
+    color: #cc0000;
+}
+
+#link1:visited {
+    color: #a00000;
+}
+
+#link1:hover {
+    background-color: #a3e69c;
+    color: #990000;
+}
+
+#link1:active {
+    background-color: #8ddc85;
+}
+
+#link2 {
+    background-color: #4d4d4d;
+    color: #ffff33;
+}
+
+#link2:visited {
+    color: #e6e600;
+}
+
+#link2:hover {
+    background-color: #5c5c5c;
+    color: #ffff66;
+}
+
+#link2:active {
+    background-color: #383838;
+}
+
+#link3 {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+#link3:visited {
+    color: #dddddd;
+}
+
+#link3:hover {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+#link3:active {
+    background-color: #333333;
+}
+
+.formatting-title {
+    color: #2e7d32;
+    background-color: #f4f1d0;
+    padding: 10px 15px;
+    margin: 0 0 20px 0;
+}
+
+.formatting p {
+    margin: 14px 0;
+    font-size: 15px;
+}
+
+.listing-title {
+    color: #ffffff;
+    background-color: #5f9ea0;
+    padding: 10px 15px;
+    margin: 0 0 20px 0;
+}
+
+.features {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+.fruits {
+    margin: 0 auto 35px auto;
+    font-size: 14px;
+}
+
+.fruits caption {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.fruits th,
+.fruits td {
+    border: 1px solid #000000;
+    padding: 3px 8px;
+    text-align: left;
+}
+
+.camelids {
+    margin: 0 auto;
+    border: 1px solid #000000;
+    font-size: 13px;
+}
+
+.camelids caption {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.camelids th,
+.camelids td {
+    border: 1px solid #000000;
+    padding: 4px 7px;
+    text-align: center;
+}
+
+.camelids .camel-image {
+    padding: 0;
+    width: 200px;
+}
+
+.camelids .camel-image img {
+    display: block;
+}
+
+.camelids .comparison {
+    font-size: 14px;
+    line-height: 1.5;
+}
