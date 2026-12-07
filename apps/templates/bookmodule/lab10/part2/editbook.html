@@ -1,0 +1,15 @@
+{% extends "layouts/base.html" %}
+
+{% block title %}Lab 10 Part 2{% endblock title %}
+
+{% block content %}
+<h1>Edit Book</h1>
+
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Save Changes</button>
+</form>
+
+<p><a href="{% url "books.lab10_part2_listbooks" %}">Back to book list</a></p>
+{% endblock content %}
